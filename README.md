@@ -69,3 +69,7 @@ The Farm Pack now includes, in `Modules/`:
 - **Seviath's Guild Helper** - `/gi`: guild recruiting with /who, whispers and auto-invite
 
 Right-click the minimap button for a menu with all of them. License of all parts: CC BY-NC 3.0.
+
+## Information
+
+**Created by Seviath** — X (art): <https://x.com/SnakeSeviath> · <https://x.com/SMadNa5>
